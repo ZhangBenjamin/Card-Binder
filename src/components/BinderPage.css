@@ -1,0 +1,92 @@
+.binder-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+}
+
+.binder-page {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  width: 100%;
+  max-width: 680px;
+  padding: 20px;
+  background-color: #18181b; /* Classic black side-loading binder page backing */
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.binder-slot {
+  position: relative;
+  /* Standard Pokémon card ratio (2.5 x 3.5 inches) */
+  aspect-ratio: 2.5 / 3.5;
+  width: 100%;
+  padding: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.binder-slot.empty {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 2px dashed rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.binder-slot.empty:hover {
+  border-color: rgba(255, 255, 255, 0.45);
+  background-color: rgba(255, 255, 255, 0.07);
+}
+
+.empty-placeholder {
+  font-size: 1.75rem;
+  color: rgba(255, 255, 255, 0.35);
+  user-select: none;
+}
+
+.binder-slot.filled {
+  border: none;
+  background-color: transparent;
+}
+
+.binder-slot.filled:hover {
+  transform: translateY(-4px) scale(1.02);
+  z-index: 2;
+}
+
+.card-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.status-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #facc15;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 7px;
+  border-radius: 6px;
+}
+
+.page-footer {
+  font-size: 0.9rem;
+  color: #71717a;
+  font-weight: 500;
+}
