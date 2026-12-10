@@ -22,10 +22,3 @@ A local-first web application for organizing, tracking, and browsing a trading c
 
 - [Node.js](https://nodejs.org/) (v18 or higher recommended)
 - npm
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/pokemon-binder.git](https://github.com/your-username/pokemon-binder.git)
-   cd pokemon-binder
