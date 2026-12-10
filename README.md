@@ -1,16 +1,31 @@
-# React + Vite
+# TCG Interactive Binder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A local-first web application for organizing, tracking, and browsing a trading card collection in a 3×3 binder layout. Built with React, Vite, Dexie.js, and the TCGdex API. More cards will be added. 
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **3×3 Binder Layout:** Realistic 9-pocket binder pages with slot-level placement (`0–8`) so custom spreads and empty pockets stay exactly where you put them.
+- **Instant Card Search:** Search cards by name and fetch high-resolution card art, set metadata, and market pricing via the [TCGdex API](https://tcgdex.dev/) (no API key required).
+- **Offline-First Persistence:** Stores owned cards, wishlist items, condition notes, and page/slot positions locally in the browser using IndexedDB via [Dexie.js](https://dexie.org/).
+- **Collection Management:** Track card status (`Owned` vs. `Wishlist`), card variants, and estimated collection value.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, Vite, CSS
+- **Local Database:** Dexie.js (IndexedDB wrapper)
+- **Card Data & Pricing:** TCGdex REST API
+- **Linting:** Oxlint
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/your-username/pokemon-binder.git](https://github.com/your-username/pokemon-binder.git)
+   cd pokemon-binder
